@@ -13,7 +13,7 @@ export const profile = {
   github: "https://github.com/Sandeep-R-Kurup",
   resume: "/resume.pdf",
   photo: "/photo.jpg" as string | null,
-  siteUrl: "https://sandeep-portfolio-umber-eight.vercel.app",
+  siteUrl: "https://sandeep-r-kurup.vercel.app",
 
   about: [
     "I'm an AI engineer with 3+ years of building production systems end to end, from multi-agent orchestration and RAG pipelines to the multi-tenant APIs, event-driven queues and cloud infrastructure underneath them.",

@@ -1,6 +1,6 @@
 # Sandeep R Kurup · AI Engineer portfolio
 
-Personal portfolio with a WebGL liquid-cursor background. Live: https://sandeep-portfolio-umber-eight.vercel.app
+Personal portfolio with a WebGL liquid-cursor background. Live: https://sandeep-r-kurup.vercel.app
 
 - **Stack:** Next.js (App Router, static export), TypeScript, Tailwind CSS v4, Framer Motion
 - **Liquid cursor:** `src/components/FluidCursor.tsx`, a Navier–Stokes fluid simulation in WebGL shaders, adapted from Pavel Dobryakov's MIT-licensed [WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation). Falls back to a static gradient on touch devices and with reduced motion.
