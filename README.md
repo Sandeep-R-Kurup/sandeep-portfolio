@@ -11,3 +11,7 @@ npm install
 npm run dev     # http://localhost:3000
 npm run build   # static site in out/
 ```
+
+## Deployment
+
+Hosted on Vercel and connected to this repo: every push to `main` deploys to production automatically.
